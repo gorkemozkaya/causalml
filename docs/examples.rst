@@ -18,6 +18,7 @@ Follow the below links for an approximate ordering of example tutorials from int
     examples/iv_nlsym_synthetic_data
     examples/sensitivity_example_with_synthetic_data
     examples/sensitivity_analysis_quickstart
+    examples/sensitivity_analysis_reference_confounder
     examples/counterfactual_unit_selection
     examples/counterfactual_value_optimization
     examples/feature_selection
